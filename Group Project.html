@@ -1,0 +1,692 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dijasahid Creative Branding & Graphic Design Agency</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for professional social and feature icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="logo">
+            <span class="logo-accent">Dijasahid</span> GFX
+        </div>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1>Dijasahid Creative Branding & Graphic Design Agency</h1>
+            <p>Bringing your corporate branding, premium flyers, and bespoke magazine layouts to life with precision and style.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Start Your Project</a>
+                <a href="#portfolio" class="btn btn-secondary">View Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">What We Do</h2>
+            <p class="section-subtitle">Professional creative assets designed to elevate your business presence.</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-layer-group"></i></div>
+                    <h3>Corporate Branding</h3>
+                    <p>Complete visual identity packages including distinctive logo design, business cards, and corporate color palettes tailored to your company's mission.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-book-open"></i></div>
+                    <h3>Flyers & Magazines</h3>
+                    <p>Eye-catching promotional layouts, high-impact marketing flyers, and publication-ready magazine covers engineered to instantly grab audience attention.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h3>Image Processing</h3>
+                    <p>Advanced expert editing featuring seamless background removals, technical subject compositing, document restoration, and precision touch-ups.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section (Media Integration) -->
+    <section id="portfolio" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">Featured Creations</h2>
+            <p class="section-subtitle">A showcase of high-quality corporate design layouts and creative branding elements.</p>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=600&q=80" alt="Corporate Branding Design Showcase">
+                    <div class="portfolio-overlay">
+                        <h4>Corporate Branding Identity</h4>
+                        <p>Visual Style Kit</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1541462608141-ad4979e408c9?auto=format&fit=crop&w=600&q=80" alt="Premium Magazine Cover Layout">
+                    <div class="portfolio-overlay">
+                        <h4>Birthday Magazine Cover</h4>
+                        <p>Print & Layout Design</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80" alt="Advanced Subject Compositing Showcase">
+                    <div class="portfolio-overlay">
+                        <h4>Advanced Image Processing</h4>
+                        <p>Subject Compositing</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Form Section (User Input and Validation Criteria) -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Let's Work Together</h2>
+            <p class="section-subtitle">Ready to scale your brand? Fill out the project brief form below and send over your details.</p>
+            
+            <div class="contact-wrapper">
+                <form id="projectForm" class="contact-form" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="userName">Full Name <span class="required">*</span></label>
+                            <input type="text" id="userName" name="userName" placeholder="Your Name" required>
+                            <div class="error-message" id="nameError">Name must be at least 3 characters long.</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="userEmail">Email Address <span class="required">*</span></label>
+                            <input type="email" id="userEmail" name="userEmail" placeholder="yourname@example.com" required>
+                            <div class="error-message" id="emailError">Please enter a valid business email address.</div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="projectType">Project Requirements <span class="required">*</span></label>
+                        <select id="projectType" name="projectType" required>
+                            <option value="">-- Select Service Type --</option>
+                            <option value="branding">Corporate Branding Identity</option>
+                            <option value="flyer">Flyer / Magazine Layout</option>
+                            <option value="processing">Technical Image Processing</option>
+                        </select>
+                        <div class="error-message" id="typeError">Please choose a service option.</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="projectMessage">Brief Project Details <span class="required">*</span></label>
+                        <textarea id="projectMessage" name="projectMessage" rows="5" placeholder="Describe your layout requirements, style preferences, and dimensions..." required></textarea>
+                        <div class="error-message" id="messageError">Please type out details about your project needs.</div>
+                    </div>
+                    <button type="submit" class="btn btn-submit">Submit Assignment Form</button>
+                    <div class="success-banner" id="successBanner">
+                        <i class="fa-solid fa-circle-check"></i> Project application validated and submitted successfully!
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-container">
+            <p class="footer-copy">&copy; 2026 Dijasahid Creative Branding & Graphic Design Agency. All Rights Reserved.</p>
+            <p class="footer-handles">Creative Handle: <span class="highlight">@sultan_quevoh</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+```
+### 🎨 File 2: style.css
+Create a file named style.css in the exact same directory and paste this responsive code:
+```css
+/* --- Global Theme & Variable Declarations --- */
+:root {
+    --primary-color: #0056b3;
+    --secondary-color: #001f4d;
+    --accent-color: #00d2ff;
+    --dark-bg: #111111;
+    --light-bg: #f8f9fa;
+    --text-main: #333333;
+    --text-muted: #666666;
+    --error-color: #dc3545;
+    --success-color: #28a745;
+    --transition-speed: 0.3s;
+}
+
+/* --- Base Reset Layer --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: var(--text-main);
+    background-color: #ffffff;
+}
+
+/* --- Structural Containers --- */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-padding {
+    padding: 80px 0;
+}
+
+.bg-light {
+    background-color: var(--light-bg);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.25rem;
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin-bottom: 50px;
+}
+
+/* --- Header & Navigation Layout --- */
+header {
+    background-color: var(--dark-bg);
+    color: #ffffff;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo-accent {
+    color: var(--accent-color);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: color var(--transition-speed);
+}
+
+.nav-links a:hover {
+    color: var(--accent-color);
+}
+
+/* --- Hero Showcase Design --- */
+.hero-section {
+    background: linear-gradient(rgba(0, 31, 77, 0.75), rgba(17, 17, 17, 0.85)), 
+                url('https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+    height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    max-width: 700px;
+    margin: 0 auto 35px auto;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+/* --- Standardized UI Button System --- */
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: transform var(--transition-speed), background-color var(--transition-speed);
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border: none;
+    margin-right: 15px;
+}
+
+.btn-primary:hover {
+    background-color: #004494;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+}
+
+.btn-secondary:hover {
+    background-color: #ffffff;
+    color: var(--dark-bg);
+}
+
+/* --- Flexible Multi-Column Services Grid --- */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.service-icon {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    margin-bottom: 15px;
+    color: var(--secondary-color);
+    font-size: 1.4rem;
+}
+
+.service-card p {
+    color: var(--text-muted);
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* --- High-Quality Media Showcase Gallery --- */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.portfolio-item {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    height: 250px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-speed);
+}
+
+.portfolio-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(transparent, rgba(0, 31, 77, 0.95));
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 20px;
+    opacity: 0;
+    transition: opacity var(--transition-speed);
+}
+
+.portfolio-item:hover img {
+    transform: scale(1.05);
+}
+
+.portfolio-item:hover .portfolio-overlay {
+    opacity: 1;
+}
+
+.portfolio-overlay h4 {
+    color: #ffffff;
+    font-size: 1.2rem;
+    margin-bottom: 4px;
+}
+
+.portfolio-overlay p {
+    color: var(--accent-color);
+    font-size: 0.9rem;
+}
+
+/* --- Validated Form & User Input Mechanics --- */
+.contact-wrapper {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.contact-form {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--secondary-color);
+}
+
+.required {
+    color: var(--error-color);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    color: var(--text-main);
+    transition: border-color var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(0, 86, 179, 0.15);
+}
+
+/* Validation System Visual State Classes */
+.form-group.invalid input,
+.form-group.invalid select,
+.form-group.invalid textarea {
+    border-color: var(--error-color);
+    background-color: #fff8f8;
+}
+
+.error-message {
+    color: var(--error-color);
+    font-size: 0.85rem;
+    margin-top: 5px;
+    font-weight: 500;
+    display: none;
+}
+
+.form-group.invalid .error-message {
+    display: block;
+}
+
+.btn-submit {
+    background-color: var(--secondary-color);
+    color: #ffffff;
+    border: none;
+    width: 100%;
+    padding: 14px;
+    font-size: 1.1rem;
+}
+
+.btn-submit:hover {
+    background-color: var(--dark-bg);
+}
+
+.success-banner {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    padding: 15px;
+    border-radius: 4px;
+    margin-top: 20px;
+    font-weight: 600;
+    text-align: center;
+    display: none;
+}
+
+/* --- Clean Footer Section --- */
+footer {
+    background-color: var(--dark-bg);
+    color: #ffffff;
+    padding: 30px 20px;
+    text-align: center;
+    border-top: 3px solid var(--primary-color);
+}
+
+.footer-container p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+}
+
+.footer-copy {
+    color: #aaaaaa;
+}
+
+.footer-handles .highlight {
+    color: var(--accent-color);
+    font-weight: bold;
+}
+
+/* --- RESPONSIVE MEDIA QUERIES (Guarantees Perfect Adaptability) --- */
+@media (max-width: 992px) {
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+    
+    .logo {
+        margin-bottom: 15px;
+    }
+    
+    .nav-links li {
+        margin: 0 15px;
+    }
+    
+    .hero-section {
+        height: 60vh;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-content p {
+        font-size: 1rem;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    
+    .section-padding {
+        padding: 50px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-links {
+        flex-direction: column;
+        text-align: center;
+        width: 100%;
+    }
+    
+    .nav-links li {
+        margin: 8px 0;
+    }
+    
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+    }
+    
+    .btn {
+        width: 100%;
+        max-width: 280px;
+        margin-right: 0 !important;
+    }
+    
+    .contact-form {
+        padding: 20px;
+    }
+}
+
+```
+### ⚙️ File 3: script.js
+Create a file named script.js in the exact same directory and paste this form-validation code:
+```javascript
+document.addEventListener('DOMContentLoaded', () => {
+    const form = document.getElementById('projectForm');
+    const successBanner = document.getElementById('successBanner');
+
+    form.addEventListener('submit', (event) => {
+        event.preventDefault(); // Lock form auto-reloading
+        
+        // Track the current validation state
+        let isFormValid = true;
+
+        // 1. Name Field Validation Mechanics
+        const nameInput = document.getElementById('userName');
+        if (nameInput.value.trim().length < 3) {
+            nameInput.parentElement.classList.add('invalid');
+            isFormValid = false;
+        } else {
+            nameInput.parentElement.classList.remove('invalid');
+        }
+
+        // 2. Email Field Validation Mechanics (Using Standard Regex Pattern Matching)
+        const emailInput = document.getElementById('userEmail');
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailRegex.test(emailInput.value.trim())) {
+            emailInput.parentElement.classList.add('invalid');
+            isFormValid = false;
+        } else {
+            emailInput.parentElement.classList.remove('invalid');
+        }
+
+        // 3. Selection Box Service Type Validation Mechanics
+        const typeInput = document.getElementById('projectType');
+        if (typeInput.value === "") {
+            typeInput.parentElement.classList.add('invalid');
+            isFormValid = false;
+        } else {
+            typeInput.parentElement.classList.remove('invalid');
+        }
+
+        // 4. Project Message Details Validation Mechanics
+        const messageInput = document.getElementById('projectMessage');
+        if (messageInput.value.trim().length < 10) {
+            messageInput.parentElement.classList.add('invalid');
+            isFormValid = false;
+        } else {
+            messageInput.parentElement.classList.remove('invalid');
+        }
+
+        // Action Trigger if Form passes all 4 Criteria
+        if (isFormValid) {
+            successBanner.style.display = 'block';
+            form.reset();
+            
+            // Auto hide banner notification smoothly after 5 seconds
+            setTimeout(() => {
+                successBanner.style.display = 'none';
+            }, 5000);
+        } else {
+            successBanner.style.display = 'none';
+        }
+    });
+
+    // Real-time input listening loops to automatically clear error borders as the user writes
+    const inputs = [document.getElementById('userName'), document.getElementById('userEmail'), document.getElementById('projectType'), document.getElementById('projectMessage')];
+    inputs.forEach(input => {
+        input.addEventListener('input', () => {
+            if (input.parentElement.classList.contains('invalid')) {
+                input.parentElement.classList.remove('invalid');
+            }
+        });
+    });
